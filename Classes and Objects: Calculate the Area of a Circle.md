@@ -33,5 +33,9 @@ obj.mech(r)
 Enter radius: 5
 
 Area of circle: 78.53981633974483
+
+
+<img width="405" height="180" alt="Screenshot 2026-12-19 195045" src="https://github.com/user-attachments/assets/7f98c34e-8e7f-4728-88e1-32ee86fb21ff" />
+
 ## Result
 Thus, the Python program to calculate the area of a circle using a class and object was executed successfully.
