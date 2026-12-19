@@ -48,5 +48,8 @@ Original Dictionary: {'b': 3, 'a': 1, 'c': 2}
 Sorted by Keys: {'a': 1, 'b': 3, 'c': 2}
 
 Sorted by Values: {'a': 1, 'c': 2, 'b': 3}
+
+<img width="547" height="212" alt="Screenshot 2026-12-19 195118" src="https://github.com/user-attachments/assets/6d3792a4-cfcc-40b8-aa32-8b3e2650c902" />
+
 ## Result
 Thus, the Python program to sort a dictionary alphabetically by keys and values was executed successfully.
