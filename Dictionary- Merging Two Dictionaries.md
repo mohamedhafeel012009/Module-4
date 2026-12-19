@@ -24,5 +24,8 @@ merge()
 
 ## Output
 Merged dictionary: {'a': 10, 'b': 20, 'c': 30, 'd': 40}
+
+<img width="635" height="152" alt="Screenshot 2026-12-19 195101" src="https://github.com/user-attachments/assets/fbc89f6b-ccc4-45db-978c-92dd6251a3a5" />
+
 ## Result
 Thus, the Python program to merge two dictionaries using the ** unpacking operator was executed successfully.
