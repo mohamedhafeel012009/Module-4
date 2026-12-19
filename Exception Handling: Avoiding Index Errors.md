@@ -23,5 +23,8 @@ except IndexError:
 
 ## Output
 You're out of list range
+
+<img width="310" height="150" alt="Screenshot 2026-12-19 195134" src="https://github.com/user-attachments/assets/fa151d87-490a-47d7-bd1d-9cea63c3464b" />
+
 ## Result
 Thus, the Python program to handle IndexError using try-except block was executed successfully.
